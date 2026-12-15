@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宁波市九久餐饮有限公司_甬味团餐配送_宁波食堂管理服务</title>
+<meta name="description" content="宁波市九久餐饮有限公司专注甬城团餐配送、企业食堂托管与宴席定制，十余年深耕宁波餐饮服务，食材可溯、菜品本地、配送准时。">
+<meta name="keywords" content="宁波市九久餐饮有限公司,宁波团餐配送,宁波食堂管理,企业食堂托管,宁波宴席定制">
+<meta name="author" content="宁波市九久餐饮有限公司">
+<meta property="og:title" content="宁波市九久餐饮有限公司_甬味团餐配送_宁波食堂管理服务">
+<meta property="og:description" content="专注甬城团餐配送、企业食堂托管与宴席定制，食材可溯、配送准时。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jiujiucanyin.example/">
+<style>
+:root{
+  --brand:#0f6b5c;
+  --brand-dark:#0a4f44;
+  --brand-light:#e6f2ef;
+  --accent:#d97820;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b2a;
+  --ink-2:#42595a;
+  --line:#d7e3e0;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,107,92,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(92%,var(--max));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.5px;max-width:58%;}
+.logo .mark{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:linear-gradient(140deg,var(--brand),#12957f);color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;}
+.logo span{line-height:1.25;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap;}
+.main-nav a{padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand-light);color:var(--brand-dark);}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 500px at 80% -10%,#dff0ec 0%,transparent 60%),linear-gradient(180deg,#eef7f5,#f6faf9);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero-eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8f4a06;
+  border:1px solid #f2d6b4;border-radius:999px;padding:.22rem .85rem;
+  font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;
+  padding:.72rem 1.3rem;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(15,107,92,.25);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.95);
+  border-radius:12px;padding:.55rem .85rem;font-size:.84rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:0 6px 16px rgba(0,0,0,.12);
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand);}
+.stat small{color:var(--ink-2);font-size:.82rem;}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:66ch;margin-bottom:1.6rem;}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1.5px;text-transform:uppercase;}
+.section-head p{color:var(--ink-2);}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.searchbox{display:flex;gap:.5rem;align-items:center;}
+.searchbox input{
+  border:1px solid var(--line);border-radius:11px;padding:.55rem .9rem;font-size:.92rem;
+  min-width:min(240px,52vw);background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,107,92,.14);}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd9d3;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{margin:0;font-size:1.08rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0;}
+.meta-row{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-2);}
+.actions{display:flex;gap:.45rem;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.28rem .6rem;
+  font-size:.84rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.28rem;align-items:center;
+  transition:all .15s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:#fdeceb;border-color:#f0b4ae;color:#b4362c;}
+.icon-btn.saved{background:var(--accent-soft);border-color:#efc89c;color:#8f4a06;}
+.tagline{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);border-radius:6px;padding:.1rem .5rem;}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 1.6rem;margin-top:1.4rem;}
+.feature{display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;}
+.feature .ico{
+  flex:0 0 42px;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.95rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.25rem;}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* split media */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center;}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1.4rem;}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding:0 0 1.3rem 1rem;}
+.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+.timeline b{display:block;color:var(--brand-dark);}
+.timeline span{color:var(--ink-2);font-size:.93rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item[open] .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line);padding-top:.85rem;}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;margin-bottom:.7rem;}
+.comment .who{display:flex;justify-content:space-between;font-size:.86rem;color:var(--ink-2);margin-bottom:.3rem;}
+.comment p{margin:0;font-size:.93rem;}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#eaf5f2;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between;align-items:center;}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{margin:0;max-width:52ch;color:#d6eae5;}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);}
+
+/* footer */
+footer{background:#0d3f37;color:#c9e2dc;padding:2.4rem 0 1.4rem;margin-top:0;}
+footer a{color:#a9d5cb;}
+footer a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid li{margin-bottom:.4rem;font-size:.9rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fc4bc;}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0d3f37;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(12,32,29,.55);display:none;place-items:center;padding:1.2rem;z-index:130;}
+.modal.show{display:grid;}
+.modal-card{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;}
+.modal-card h3{margin-bottom:.4rem;}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:none;background:none;font-size:1.2rem;cursor:pointer;color:var(--ink-2);line-height:1;}
+.modal-card label{display:block;font-size:.88rem;font-weight:700;margin:.7rem 0 .25rem;}
+.modal-card input,.modal-card textarea,.modal-card select{width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-size:.92rem;font-family:inherit;}
+.modal-card textarea{min-height:88px;resize:vertical;}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,107,92,.35);display:none;z-index:100;
+}
+.to-top.show{display:block;}
+
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(15,107,92,.12);display:none;padding:.6rem 5%;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .main-nav a{display:block;padding:.7rem .8rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid,.grid-2,.feature-list,.split{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .searchbox input{min-width:0;width:100%;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"宁波市九久餐饮有限公司",
+  "alternateName":"九久餐饮",
+  "url":"https://www.jiujiucanyin.example/",
+  "description":"宁波市九久餐饮有限公司专注甬城团餐配送、企业食堂托管与宴席定制，食材可溯、配送准时，服务宁波及周边园区与企事业单位。",
+  "areaServed":{"@type":"Place","name":"浙江省宁波市"},
+  "address":{"@type":"PostalAddress","addressLocality":"宁波市","addressRegion":"浙江省","addressCountry":"CN"},
+  "contactPoint":{"@type":"ContactPoint","telephone":"0574-8000-9000","contactType":"customer service","availableLanguage":"zh-CN"},
+  "slogan":"甬味团餐，久久为功",
+  "foundingDate":"2012-09-09"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="宁波市九久餐饮有限公司首页">
+      <span class="mark" aria-hidden="true">九久</span>
+      <span>宁波市九久餐饮有限公司</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于九久</a></li>
+        <li><a href="#service">餐饮服务</a></li>
+        <li><a href="#menu">甬味菜单</a></li>
+        <li><a href="#quality">品质溯源</a></li>
+        <li><a href="#news">餐饮资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系洽谈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">宁波本地 · 团餐与食堂服务</span>
+        <h1>宁波市九久餐饮有限公司，把甬城烟火气端上每一张餐桌</h1>
+        <p class="lead">从园区食堂托管到企业团餐配送，从清晨海鲜直采到午间热链送餐，宁波市九久餐饮有限公司用十余年时间，把“新鲜、稳定、有滋味”三件小事做成了体系。我们服务宁波城区与周边县市的企事业单位、写字楼园区和学校后勤，用本地食材与本地厨师团队，守住一餐一饭的用心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">查看餐饮服务方案</a>
+          <a class="btn btn-ghost" href="#contact">预约上门试餐</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12年</b><small>深耕宁波餐饮</small></div>
+          <div class="stat"><b>160+</b><small>长期合作单位</small></div>
+          <div class="stat"><b>6:00</b><small>每日食材到仓</small></div>
+          <div class="stat"><b>3小时</b><small>热链准时送达</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1200&q=70" alt="宁波市九久餐饮有限公司团餐配送的荤素搭配工作餐" loading="eager">
+        <figcaption class="hero-badge">甬味团餐 · 当日现做</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">About Jiujiu</span>
+        <h2>一家把“久”字写进名字的宁波餐饮公司</h2>
+        <p>九久，取“长长久久”之意。宁波市九久餐饮有限公司成立于2012年，总部设在宁波，业务覆盖团餐配送、食堂托管、宴席定制与食材供应链四条线。公司坚持“厨房在中央、味道在现场”的运营思路，中央厨房统一净菜、统一调味，现场厨房负责最后一道火力，让标准化与地方风味同时成立。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>团队与网络</h3>
+          <p>公司现有专业厨师与营养配餐人员数十名，其中多位主厨出自宁波本地厨房，熟悉糟、醉、酱、盐焗等甬帮手法；配送团队按片区划分，宁波市区与周边县市均可当日响应。为支撑高峰时段的用餐需求，我们在城区设有多处中转备餐点，实现“一地制作、多点分发”。</p>
+          <p>在管理上，宁波市九久餐饮有限公司执行统一的采购台账、留样制度与设备巡检表，每个服务点位配备驻点管家，负责每日菜单确认、口味反馈收集与临时加餐协调，让食堂运营方少花心思。</p>
+          <ul class="timeline">
+            <li><b>2012年</b><span>公司创立，承接宁波首个小微园区食堂托管项目。</span></li>
+            <li><b>2016年</b><span>中央厨房投产，形成净菜加工与冷链配送能力。</span></li>
+            <li><b>2019年</b><span>推出“甬味菜单”系列，本地菜占比提升至六成。</span></li>
+            <li><b>2022年</b><span>建立食材溯源系统，扫码可查供应商与批次。</span></li>
+            <li><b>2026年</b><span>服务网络覆盖宁波城区与周边县市，长期合作单位超过160家。</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=70" alt="宁波市九久餐饮有限公司中央厨房内厨师正在备餐" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Services</span>
+        <h2>四条业务线，覆盖一日三餐与重要场合</h2>
+        <p>无论是一百人的写字楼午餐，还是三百人的年会宴席，宁波市九久餐饮有限公司都能按场景给出可执行的餐饮方案。以下服务均可按人数、预算与场地条件组合。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="服务类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部服务</button>
+          <button class="chip" data-filter="serve" aria-pressed="false">团餐配送</button>
+          <button class="chip" data-filter="manage" aria-pressed="false">食堂托管</button>
+          <button class="chip" data-filter="banquet" aria-pressed="false">宴席定制</button>
+          <button class="chip" data-filter="supply" aria-pressed="false">食材供应</button>
+        </div>
+        <div class="searchbox">
+          <label class="sr-only" for="svcSearch">搜索餐饮服务</label>
+          <input id="svcSearch" type="search" placeholder="搜索方案，如：配送、托管、宴席">
+          <button class="btn btn-ghost" id="svcClear" type="button">重置</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 6 项服务，当前显示全部。</p>
+
+      <div class="grid" id="svcGrid">
+        <article class="card" data-cat="serve" data-keywords="团餐 配送 午餐 盒饭 送餐">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="宁波市九久餐饮有限公司团餐配送的盒装午餐" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">团餐配送</span>
+            <h3>企业团餐热链配送</h3>
+            <p>按人数配置两荤两素一汤或三荤三素，采用保温箱与时间标签双重管理，宁波城区准时送达，支持临时加餐与口味定制。</p>
+            <div class="meta-row">
+              <span>起送 30 份</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="86">赞 <b>86</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="manage" data-keywords="食堂 托管 承包 管理 后勤">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="宁波市九久餐饮有限公司托管的企业食堂就餐区" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">食堂托管</span>
+            <h3>食堂托管与运营</h3>
+            <p>从菜单设计、人员派驻到设备维保一站式托管，驻点管家每日对接，月度满意度回访，食堂运营有据可依。</p>
+            <div class="meta-row">
+              <span>100 人以上</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="74">赞 <b>74</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="banquet" data-keywords="宴席 定制 年会 婚宴 会议餐">
+          <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=800&q=70" alt="宁波市九久餐饮有限公司承接的年会宴席摆台" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">宴席定制</span>
+            <h3>年会与宴席定制</h3>
+            <p>提供冷盘、热炒、点心三段式菜单，可搭配甬帮经典菜与海鲜时令，支持现场明档与茶歇台布置。</p>
+            <div class="meta-row">
+              <span>20 桌起订</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="59">赞 <b>59</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="supply" data-keywords="食材 供应 采购 溯源 净菜">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="宁波市九久餐饮有限公司食材供应中的新鲜蔬菜分装" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">食材供应</span>
+            <h3>净菜与食材直供</h3>
+            <p>早市直采、当日分拣、净菜标准包装，附产地与批次信息，适合有自营厨房但缺供应链能力的单位。</p>
+            <div class="meta-row">
+              <span>次日达</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="41">赞 <b>41</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="serve" data-keywords="会议餐 茶歇 活动 餐盒">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="宁波市九久餐饮有限公司提供的会议茶歇与简餐" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">团餐配送</span>
+            <h3>会议餐与茶歇</h3>
+            <p>按会议节奏安排餐点，轻食、点心、热饮组合可选，专人现场补货，不打断议程。</p>
+            <div class="meta-row">
+              <span>提前 1 天预订</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="33">赞 <b>33</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="manage" data-keywords="营养 配餐 健康 菜单">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="宁波市九久餐饮有限公司营养配餐时的均衡餐盘" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">食堂托管</span>
+            <h3>营养配餐与菜单优化</h3>
+            <p>由营养配餐人员参与排菜，控制油盐与热量，兼顾加班夜餐、轻食窗口与节令菜单。</p>
+            <div class="meta-row">
+              <span>季度更新</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="28">赞 <b>28</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Yong Flavor Menu</span>
+        <h2>甬味菜单：本地菜撑起一半餐桌</h2>
+        <p>宁波人吃饭讲“鲜”，也讲“下饭”。宁波市九久餐饮有限公司的甬味菜单按季节轮换，海鲜、时蔬、腌糟类菜品搭配出现，既照顾老宁波的口味，也考虑到年轻员工的接受度。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=70" alt="宁波市九久餐饮有限公司甬味菜单中的清蒸海鲜" loading="lazy">
+          <div class="card-body">
+            <h3>时令海鲜，简法烹制</h3>
+            <p>清蒸、白灼、盐烤为主，少油少料，突出本味。海鲜类食材早市直采，当日到仓、当日加工，减少冰鲜时间，这也是宁波市九久餐饮有限公司在秋季供应旺季常被客户称道的一点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=70" alt="宁波市九久餐饮有限公司提供的糟香风味凉菜" loading="lazy">
+          <div class="card-body">
+            <h3>糟醉风味，开胃下饭</h3>
+            <p>糟卤、醉制、酱渍三类做法，是甬帮菜的记忆点。我们在团餐场景中把这部分菜品做成小份凉菜，既保留风味又不增加等待时间，午市高峰也能稳定出品。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=70" alt="宁波市九久餐饮有限公司食堂里的时令蔬菜与汤品" loading="lazy">
+          <div class="card-body">
+            <h3>时蔬与汤，按节气调整</h3>
+            <p>春季上新笋与豆类，夏季加重瓜类与酸味汤品，秋冬季则以根茎菜与炖汤为主。菜单每周微调、每季大调，避免长期重复带来的口味疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=70" alt="宁波市九久餐饮有限公司员工食堂的轻食窗口" loading="lazy">
+          <div class="card-body">
+            <h3>轻食窗口，照顾不同需求</h3>
+            <p>为健身人群、控糖人群设置轻食窗口，提供低油主食、水煮蛋白与沙拉，同时保留传统窗口的自由选择，让同一个食堂满足不同人群。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Quality & Traceability</span>
+        <h2>看得见的品质：从采购台账到留样柜</h2>
+        <p>餐饮服务最容易出问题的环节，往往不是味道，而是流程上的侥幸。宁波市九久餐饮有限公司把关键控制点拆成可检查的动作，让每一餐都有记录可回溯。</p>
+      </div>
+
+      <div class="feature-list">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <div>
+            <h3>供应商白名单</h3>
+            <p>蔬菜、肉类、水产、米面油分类建档，每季度复核资质与抽检结果，不达标的供应商不进入采购名单。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <div>
+            <h3>到货双人验收</h3>
+            <p>到仓食材由收货人与品控同时验收，核对温度、批次与感官状态，问题批次当场拒收并记录。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <div>
+            <h3>48 小时留样</h3>
+            <p>每个供餐点位按菜品留样不少于48小时，留样柜上锁、专人管理，标签标注时间与制作人。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <div>
+            <h3>配送时间标签</h3>
+            <p>出餐、装车、送达三个时间点全程记录，超时餐品不进入分餐环节，确保热链质量稳定。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">05</div>
+          <div>
+            <h3>设备日检月保</h3>
+            <p>冷库、消毒柜、抽排系统按日巡检，月度保养记录留档，避免因设备故障影响出餐。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">06</div>
+          <div>
+            <h3>满意度月度回访</h3>
+            <p>每月回收用餐满意度问卷，针对口味、分量、温度三项重点改进，改进结果向客户反馈。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">News & Notes</span>
+        <h2>餐饮资讯与动态</h2>
+        <p>关于食堂运营、团餐管理、时令食材与行业观察的记录，来自宁波市九久餐饮有限公司的一线实践。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">2026-11-18</span>
+            <h3>冬季食堂菜单调整的三个细节</h3>
+            <p>进入冬季，热菜保温时间拉长，汤品与炖菜比例上升。我们建议食堂把主食温度与汤品出场顺序一并调整，避免“菜热饭凉”的常见问题。</p>
+            <div class="meta-row">
+              <span>运营观察</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="22">赞 <b>22</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">2026-10-29</span>
+            <h3>团餐配送如何做到“准”与“热”</h3>
+            <p>配送环节的两难在于时间与温度互相牵制。通过分区发车、保温箱分层与路线预演，宁波市九久餐饮有限公司把午市高峰的误差压到十分钟以内。</p>
+            <div class="meta-row">
+              <span>配送实践</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="18">赞 <b>18</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">2026-09-15</span>
+            <h3>时令海鲜上桌前的验收清单</h3>
+            <p>鱼虾贝类到仓后的验收重点不同：鱼看眼与鳃，虾看弹与壳，贝看闭口状态。把验收经验写成清单，比口头交代更可靠。</p>
+            <div class="meta-row">
+              <span>食材溯源</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-base="15">赞 <b>15</b></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于合作方式、费用结构与服务范围的解答。若仍有疑问，可通过页面底部入口与我们联系。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary class="faq-q">宁波市九久餐饮有限公司可以做几人的食堂托管？<span class="plus" aria-hidden="true">+</span></summary>
+        <div class="faq-a">常规托管项目以日均100人以上为主，人数较少的单位可选择团餐配送或净菜直供，按实际用餐规模调整方案。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">配送范围覆盖哪些区域？<span class="plus" aria-hidden="true">+</span></summary>
+        <div class="faq-a">宁波城区可当日响应，周边县市按距离安排专线。跨区域项目会提前一周沟通路线与到场时间，并在试餐阶段完成预演。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">菜单可以按单位要求定制吗？<span class="plus" aria-hidden="true">+</span></summary>
+        <div class="faq-a">可以。我们提供基础甬味菜单与定制菜单两套体系，定制部分可按口味偏好、忌口、宗教饮食与预算区间调整，菜单确认后执行一个月再复盘优化。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">如何确保食材新鲜可靠？<span class="plus" aria-hidden="true">+</span></summary>
+        <div class="faq-a">食材来自白名单供应商，到货双人验收，按品类设置温度与批次标准；每日留样不少于48小时，台账保存备查，客户可随时提出查看需要。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">合作前可以先试餐吗？<span class="plus" aria-hidden="true">+</span></summary>
+        <div class="faq-a">可以安排试餐。试餐环节包含三档菜单小样与现场讲解答疑，帮助客户在签署前判断口味与流程是否匹配。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="comment">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Voices</span>
+        <h2>来自就餐者的声音</h2>
+        <p>食堂好不好的答案在餐盘里。以下为部分合作单位员工的日常反馈记录。</p>
+      </div>
+      <div class="comment">
+        <div class="who"><strong>园区行政 · 王女士</strong><span>2026-11-21</span></div>
+        <p>午市高峰最能看出配送稳不稳。这半年基本按时到，偶尔加餐也能协调，饭菜温度比之前合作的公司好很多。</p>
+      </div>
+      <div class="comment">
+        <div class="who"><strong>制造企业员工 · 张先生</strong><span>2026-10-30</span></div>
+        <p>菜是家常味，不齁咸。海鲜偶尔会有，量不算大但新鲜。轻食窗口对我的减脂计划很友好。</p>
+      </div>
+      <div class="comment">
+        <div class="who"><strong>活动策划 · 李女士</strong><span>2026-09-12</span></div>
+        <p>年会三百人的桌餐，从试餐到现场摆台衔接都很顺，明档那一段氛围拉得不错，员工拍了很多照片。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>想了解宁波市九久餐饮有限公司的合作方案？</h2>
+          <p>留下联系方式或直接发起对话，我们会根据用餐人数、场地条件与预算给出可行方案，并安排试餐时间。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-ghost" type="button" id="openModal">提交合作需求</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <div class="card-body">
+            <h3>商务联系</h3>
+            <p>服务电话：0574-8000-9000<br>合作邮箱：service@jiujiucanyin.example<br>办公地址：浙江省宁波市（具体门牌可致电确认）</p>
+            <p>服务时间：周一至周六 08:00—18:00，节假日值班座机保持有人接听。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>到店与接待说明</h3>
+            <p>如需实地考察中央厨房，请提前一个工作日预约，我们将安排专人陪同，介绍净菜加工、留样管理与配送发车流程。</p>
+            <p>支持企业行政、工会与后勤部门多位同事同行，建议人数控制在8人以内，便于分区分批参观。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>宁波市九久餐饮有限公司</h3>
+        <p style="font-size:.9rem;color:#a9d5cb">甬味团餐，久久为功。专注宁波团餐配送、企业食堂托管与宴席定制，用本地食材与稳定流程，服务每一张餐桌。</p>
+      </div>
+      <div>
+        <h3>业务</h3>
+        <ul>
+          <li><a href="#service">团餐配送</a></li>
+          <li><a href="#service">食堂托管</a></li>
+          <li><a href="#service">宴席定制</a></li>
+          <li><a href="#service">食材供应</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">关于九久</a></li>
+          <li><a href="#menu">甬味菜单</a></li>
+          <li><a href="#quality">品质溯源</a></li>
+          <li><a href="#news">餐饮资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comment">就餐反馈</a></li>
+          <li><a href="#contact">联系洽谈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2012—2026 宁波市九久餐饮有限公司 版权所有</span>
+      <span>甬味团餐 · 食堂管理 · 宁波本地服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交合作需求</h3>
+    <p style="color:#42595a;font-size:.92rem">填写后我们会在一个工作日内回电，确认用餐人数与试餐时间。</p>
+    <form id="coform">
+      <label for="fName">联系人</label>
+      <input id="fName" name="name" type="text" required placeholder="如：王女士">
+      <label for="fPhone">联系电话</label>
+      <input id="fPhone" name="phone" type="tel" required placeholder="便于回电的手机号">
+      <label for="fType">需求类型</label>
+      <select id="fType" name="type">
+        <option>团餐配送</option>
+        <option>食堂托管</option>
+        <option>宴席定制</option>
+        <option>食材供应</option>
+      </select>
+      <label for="fMsg">补充说明</label>
+      <textarea id="fMsg" name="msg" placeholder="用餐人数、所在区域、期望试餐时间等"></textarea>
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem">提交需求</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.getElementById('chips');
+  var grid=document.getElementById('svcGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var search=document.getElementById('svcSearch');
+  var note=document.getElementById('filterNote');
+  var clearBtn=document.getElementById('svcClear');
+  var current='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=(current==='all'||c.dataset.cat===current);
+      var text=(c.textContent+' '+(c.dataset.keywords||'')).toLowerCase();
+      var qOk=(!q||text.indexOf(q)>-1);
+      var vis=catOk&&qOk;
+      c.style.display=vis?'':'none';
+      if(vis)shown++;
+    });
+    note.textContent='共 '+cards.length+' 项服务，当前显示 '+shown+' 项。';
+    if(shown===0){note.textContent='没有匹配的服务，请更换关键词或点击重置。';}
+  }
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');if(!btn)return;
+    current=btn.dataset.filter;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'),function(b){
+      b.setAttribute('aria-pressed',b===btn?'true':'false');
+    });
+    applyFilter();
+  });
+  search.addEventListener('input',applyFilter);
+  clearBtn.addEventListener('click',function(){search.value='';current='all';
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'),function(b){
+      b.setAttribute('aria-pressed',b.dataset.filter==='all'?'true':'false');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var b=like.querySelector('b');
+      var base=parseInt(like.dataset.base,10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');b.textContent=base;showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');b.textContent=base+1;showToast('感谢点赞支持');
+      }
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠（details 原生），补充切换到 aria */
+  document.querySelectorAll('.faq-q').forEach(function(q){q.setAttribute('aria-expanded','false');});
+  document.querySelectorAll('details.faq-item').forEach(function(d){
+    var btn=d.querySelector('.faq-q');
+    d.addEventListener('toggle',function(){btn.setAttribute('aria-expanded',d.open?'true':'false');});
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var openBtn=document.getElementById('openModal');
+  var closeBtn=document.getElementById('modalClose');
+  function openModal(){modal.classList.add('show');document.getElementById('fName').focus();}
+  function closeModal(){modal.classList.remove('show');}
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('coform').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('需求已提交，我们将在1个工作日内回电');
+    this.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 + 当前导航高亮 */
+  var toTop=document.getElementById('toTop');
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var y=window.pageYOffset||document.documentElement.scrollTop;
+    toTop.classList.toggle('show',y>420);
+    var idx=0;
+    sections.forEach(function(s,i){if(s&&s.offsetTop-140<=y)idx=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
