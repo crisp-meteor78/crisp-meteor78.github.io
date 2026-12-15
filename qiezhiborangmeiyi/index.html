@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>企鹅直播_体育赛事高清直播平台_企鹅直播在线观看</title>
+<meta name="description" content="企鹅直播是专注体育赛事的高清在线直播平台，提供足球、篮球、电竞等热门赛事直播与赛程资讯，多路解说、流畅播放，随时随地畅享精彩比赛。">
+<meta name="keywords" content="企鹅直播,体育直播,高清直播,在线观看,赛事直播,电竞直播">
+<link rel="canonical" href="https://www.penguin-live.example.com/">
+<meta property="og:title" content="企鹅直播_体育赛事高清直播平台_企鹅直播在线观看">
+<meta property="og:description" content="企鹅直播提供足球、篮球、电竞等热门赛事高清直播，多路解说与实时赛程资讯，畅享精彩比赛。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b4f6c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "企鹅直播",
+  "url": "https://www.penguin-live.example.com/",
+  "description": "企鹅直播是专注体育赛事的高清在线直播平台，提供足球、篮球、电竞等热门赛事直播与赛程资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "企鹅直播",
+    "slogan": "让每一场精彩都不缺席"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0b4f6c;
+  --brand-2:#0f7d8f;
+  --accent:#f2a93b;
+  --accent-2:#e86a4c;
+  --ink:#16303b;
+  --ink-soft:#46626e;
+  --line:#d7e3e8;
+  --bg:#f3f8fa;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,79,108,.10);
+  --shadow-hover:0 18px 40px rgba(11,79,108,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3{line-height:1.3;color:var(--brand);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.28rem)}
+p{margin:0 0 1em}
+section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.6rem;
+}
+.skip-link{
+  position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:100;
+}
+.skip-link:focus{left:0;color:#fff}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.28rem;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:40px;height:40px;flex:0 0 auto;border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;
+  box-shadow:0 6px 14px rgba(11,79,108,.28);
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;
+}
+.nav-links a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink);font-size:.94rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e3eff3;text-decoration:none;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  border:1px solid var(--line);background:var(--card);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;border-radius:10px;
+  padding:.5rem .95rem;font-weight:700;
+}
+.nav-cta:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  padding:clamp(2.2rem,7vw,5rem) 0 clamp(2rem,6vw,4rem);
+  background:
+    radial-gradient(1000px 460px at 85% -10%,rgba(15,125,143,.22),transparent 62%),
+    radial-gradient(760px 420px at 5% 20%,rgba(242,169,59,.20),transparent 60%),
+    var(--bg);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.hero h1 span{color:var(--brand-2)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.13rem);color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  border-top:1px solid var(--line);padding-top:1.3rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--brand)}
+.hero-stats small{color:var(--ink-soft);font-size:.82rem}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+  border:6px solid #fff;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:22px;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.82rem;font-weight:700;color:var(--brand);
+}
+.pulse-dot{width:9px;height:9px;border-radius:50%;background:var(--accent-2);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.5)}}
+
+/* Generic cards / grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 8px rgba(11,79,108,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd5dd}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);margin:0;font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-2);background:#e5f2f5;border-radius:20px;padding:.18rem .65rem;margin-bottom:.7rem;
+}
+
+/* Match / live */
+.live-section{background:#fff;border-block:1px solid var(--line)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.match-list{display:grid;gap:1rem}
+.match{
+  display:grid;grid-template-columns:82px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:.2s;
+}
+.match:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.match-time{font-weight:800;color:var(--brand);font-size:.92rem;line-height:1.35}
+.match-time small{display:block;font-weight:500;color:var(--ink-soft);font-size:.76rem}
+.match-teams{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;font-weight:700}
+.match-teams .vs{color:var(--accent-2);font-size:.8rem;font-weight:700;background:#fdeee7;border-radius:6px;padding:.1rem .45rem}
+.match-meta{font-size:.8rem;color:var(--ink-soft);margin-top:.25rem;font-weight:400}
+.match .btn{padding:.5rem 1rem;font-size:.85rem}
+.live-flag{color:var(--accent-2);font-weight:700;font-size:.78rem;display:inline-flex;gap:.3rem;align-items:center}
+.hide{display:none !important}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0}
+
+/* About / brand */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:#e5f2f5;color:var(--brand-2);display:grid;place-items:center;
+  font-size:.8rem;font-weight:800;margin-top:.28rem;
+}
+
+/* Features */
+.feature-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#dceef2,#f0f8f9);font-size:1.35rem;margin-bottom:.8rem;
+}
+
+/* News */
+.news-section{background:#fff;border-block:1px solid var(--line)}
+.news-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.news-card img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s}
+.news-card:hover img{transform:scale(1.04)}
+.news-body{padding:1.1rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.news-body .date{font-size:.78rem;color:var(--ink-soft);margin-bottom:.4rem;font-weight:600}
+.news-body p{flex:1}
+.news-foot{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:.18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.liked{background:#fdeee7;border-color:var(--accent-2);color:var(--accent-2)}
+.mini-btn.saved{background:#e5f2f5;border-color:var(--brand-2);color:var(--brand-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.2rem;transition:.2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(11,79,108,.08)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent-2);font-weight:800;transition:.25s;flex:0 0 auto}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.8rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* Community / comments */
+.comment-box{max-width:900px}
+.comment-form{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.comment-form input{
+  flex:1 1 220px;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.comment-form input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(15,125,143,.15)}
+.comment-list{display:grid;gap:.8rem}
+.comment-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  font-size:.93rem;
+}
+.comment-item strong{color:var(--brand);margin-right:.5rem}
+.comment-item time{font-size:.76rem;color:var(--ink-soft)}
+
+/* Newsletter */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  border-radius:22px;padding:clamp(1.6rem,4vw,3rem);
+  color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.5rem}
+.subscribe p{color:#d9eff3;margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:.78rem 1rem;border-radius:11px;border:none;
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.sub-form .btn-primary{background:var(--accent);color:#3a2300}
+.sub-form .btn-primary:hover{background:#ffbf59;color:#3a2300}
+.form-note{font-size:.82rem;color:#c8e8ee;margin:.7rem 0 0}
+
+/* Footer */
+.site-footer{background:#0a3546;color:#cfe3e9;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#bcdbe2}
+.site-footer a:hover{color:var(--accent)}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem}
+.footer-brand p{color:#a9c9d2;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dbcc6;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.72rem 1.25rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.subscribe{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem clamp(1rem,4vw,1.4rem) 1.2rem;
+    box-shadow:0 16px 30px rgba(11,79,108,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:8px}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .match{grid-template-columns:1fr;gap:.5rem}
+  .match-time{display:flex;gap:.6rem;align-items:baseline}
+  .match-time small{display:inline}
+  .match .btn{justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-brand p{max-width:none}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-badge{left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="企鹅直播首页">
+      <span class="logo-mark" aria-hidden="true">企</span>
+      企鹅直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#live">正在直播</a></li>
+      <li><a href="#features">平台特色</a></li>
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#news">赛事资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#community">观众互动</a></li>
+      <li><a class="nav-cta" href="#subscribe">订阅开播提醒</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">企鹅直播 · 高清体育直播平台</span>
+        <h1 id="hero-title">企鹅直播，让每一场<span>精彩比赛</span>都不缺席</h1>
+        <p class="hero-lead">企鹅直播专注体育与电竞赛事的高清在线直播。从绿茵场到篮球馆，从电竞赛场到综合赛事，企鹅直播汇聚多路解说、实时比分与赛程资讯，用稳定流畅的播放体验，陪你度过每一个比赛日。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入今日直播</a>
+          <a class="btn btn-ghost" href="#about">了解企鹅直播</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><small>全年直播赛事场次</small></div>
+          <div><strong>6 路</strong><small>可选解说与画质</small></div>
+          <div><strong>99.9%</strong><small>直播播放稳定率</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80" alt="企鹅直播体育赛事直播现场，观众席与赛场灯光" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>企鹅直播 · 赛事信号稳定在线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIVE MATCHES -->
+  <section class="live-section" id="live" aria-labelledby="live-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">今日赛程</span>
+        <h2 id="live-title">企鹅直播今日热门赛事</h2>
+        <p>选择你关注的赛事类型，快速找到正在进行的直播。企鹅直播为每场比赛提供多路解说与实时比分，点击即可进入对应直播间。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="赛事类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部赛事</button>
+        <button class="chip" data-filter="football" aria-pressed="false">足球</button>
+        <button class="chip" data-filter="basketball" aria-pressed="false">篮球</button>
+        <button class="chip" data-filter="esports" aria-pressed="false">电竞</button>
+        <button class="chip" data-filter="other" aria-pressed="false">综合</button>
+      </div>
+
+      <div class="match-list" id="matchList">
+        <article class="match" data-cat="football">
+          <div class="match-time">19:30<small>足球 · 联赛</small></div>
+          <div>
+            <div class="match-teams">海港联 <span class="vs">VS</span> 山城竞技</div>
+            <div class="match-meta">多路解说 · 1080P 高清 · 实时数据面板</div>
+          </div>
+          <a class="btn btn-primary" href="#subscribe">预约提醒</a>
+        </article>
+        <article class="match" data-cat="basketball">
+          <div class="match-time">20:00<small>篮球 · 常规赛</small></div>
+          <div>
+            <div class="match-teams">北岸雄鹰 <span class="vs">VS</span> 江城流星</div>
+            <div class="match-meta">专业解说 · 战术视角回放 · 直播间互动</div>
+          </div>
+          <a class="btn btn-primary" href="#subscribe">预约提醒</a>
+        </article>
+        <article class="match" data-cat="esports">
+          <div class="match-time">21:00<small>电竞 · 小组赛</small></div>
+          <div>
+            <div class="match-teams">星火战队 <span class="vs">VS</span> 极光战队</div>
+            <div class="match-meta">选手第一视角 · 赛后数据复盘 · 弹幕助威</div>
+          </div>
+          <a class="btn btn-primary" href="#subscribe">预约提醒</a>
+        </article>
+        <article class="match" data-cat="football">
+          <div class="match-time">22:15<small>足球 · 杯赛</small></div>
+          <div>
+            <div class="match-teams">东港蓝鲸 <span class="vs">VS</span> 高原雪豹</div>
+            <div class="match-meta">双解说频道 · 高清画质切换 · 赛况速递</div>
+          </div>
+          <a class="btn btn-primary" href="#subscribe">预约提醒</a>
+        </article>
+        <article class="match" data-cat="other">
+          <div class="match-time">10:00<small>综合 · 巡回赛</small></div>
+          <div>
+            <div class="match-teams">羽毛球公开赛 <span class="vs">直播中</span></div>
+            <div class="match-meta">企鹅直播现场信号 · 多机位切换 · 技术统计</div>
+          </div>
+          <a class="btn btn-primary" href="#subscribe">观看直播</a>
+        </article>
+      </div>
+      <p class="empty-tip hide" id="emptyTip">当前筛选下暂无赛事，切换其他类型看看企鹅直播的其他直播内容。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="features-title">为什么选择企鹅直播</h2>
+        <p>企鹅直播围绕「看得清、看得稳、看得懂」打磨直播体验，从信号传输到解说配置，为不同类型的观众提供合适的观看方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="feature-icon" aria-hidden="true">🎯</div>
+          <h3>高清稳定直播</h3>
+          <p>企鹅直播采用多节点分发与自适应码率技术，网络波动时自动降低画质而不中断画面，保证比赛关键时刻不掉线。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon" aria-hidden="true">🎙️</div>
+          <h3>多路解说任选</h3>
+          <p>同一场比赛提供专业解说、嘉宾对谈、原声现场等多个音轨，观众可随时切换，找到适合自己的观赛节奏。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon" aria-hidden="true">📊</div>
+          <h3>实时数据同屏</h3>
+          <p>比分、控球率、射门次数等数据在直播画面侧栏同步更新，帮助观众在观看企鹅直播时快速理解赛场形势。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon" aria-hidden="true">🕒</div>
+          <h3>赛程预约提醒</h3>
+          <p>提前收藏关注的赛事与战队，开播前推送提醒，不错过任何一场企鹅直播重点场次，省去反复查找的时间。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon" aria-hidden="true">💬</div>
+          <h3>健康弹幕互动</h3>
+          <p>弹幕与评论区支持关键词屏蔽与举报机制，营造友好的讨论氛围，让观众在企鹅直播里边看边聊更安心。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon" aria-hidden="true">📱</div>
+          <h3>多端无缝切换</h3>
+          <p>手机、平板与桌面浏览器均可访问企鹅直播，登录后收藏与观看记录跨端同步，通勤路上也能继续看比赛。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow">关于企鹅直播</span>
+        <h2 id="about-title">一支专注赛事直播内容的团队</h2>
+        <p>企鹅直播成立于体育内容需求快速增长的时期，团队由直播技术、赛事运营与内容编辑三部分构成。我们相信，好的直播不只是把画面传出去，更要把比赛的节奏、悬念与现场气氛完整地传递给屏幕另一端的人。</p>
+        <p>多年来，企鹅直播持续优化直播链路，从信号接入、转码分发到播放器体验逐层打磨，并与多家赛事内容方保持合作，为用户提供丰富的赛事选择。企鹅直播的编辑团队每日整理赛程与赛况，帮助观众在开赛前快速了解对阵背景。</p>
+        <ul class="checklist">
+          <li>覆盖足球、篮球、电竞、羽毛球等多元赛事类型</li>
+          <li>直播画面支持画质与解说音轨自由切换</li>
+          <li>赛程提醒、收藏与观看记录跨端同步</li>
+          <li>内容编辑每日更新，赛况信息及时准确</li>
+        </ul>
+      </div>
+      <figure class="about-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=80" alt="企鹅直播团队在赛事直播控制室监看多路信号" loading="lazy" width="800" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news-section" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事资讯</span>
+        <h2 id="news-title">企鹅直播赛事观察</h2>
+        <p>来自企鹅直播编辑团队的赛前分析与赛后点评，帮你在开播前读懂对阵，在结束后回味关键瞬间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=700&q=80" alt="足球比赛现场，球员在绿茵场上拼抢" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <span class="date">2026 年 12 月 2 日</span>
+            <h3>海港联对阵山城竞技：中场控制权成胜负手</h3>
+            <p>两队近期状态接近，海港联擅长边路推进，山城竞技则依赖中场拦截后的快速反击。企鹅直播赛前数据显示，双方近五场的控球率差距不足三个百分点，中圈附近的争夺很可能决定比赛走向。</p>
+            <div class="news-foot">
+              <button class="mini-btn like-btn" data-count="86" aria-pressed="false">👍 点赞 <span>86</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="篮球比赛现场，球员投篮瞬间" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <span class="date">2026 年 12 月 1 日</span>
+            <h3>北岸雄鹰外线手感回暖，江城流星内线承压</h3>
+            <p>北岸雄鹰上一场三分命中率回升至四成以上，替补席贡献明显。江城流星内线轮换偏紧，若陷入犯规麻烦，篮板保护将成为隐患。这场对决是企鹅直播本周篮球直播的重点场次之一。</p>
+            <div class="news-foot">
+              <button class="mini-btn like-btn" data-count="64" aria-pressed="false">👍 点赞 <span>64</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80" alt="电竞比赛现场，选手在电脑前专注操作" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <span class="date">2026 年 11 月 29 日</span>
+            <h3>星火战队小组赛复盘：前期节奏与资源取舍</h3>
+            <p>星火战队在企鹅直播小组赛中展现出清晰的前期运营思路，围绕关键资源点建立优势。极光战队则擅长中后期团战，双方的节奏博弈值得期待。编辑团队整理了双方近三场的资源控制数据。</p>
+            <div class="news-foot">
+              <button class="mini-btn like-btn" data-count="102" aria-pressed="false">👍 点赞 <span>102</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于企鹅直播的常见疑问</h2>
+        <p>整理观众在使用企鹅直播时最常遇到的一些问题，帮助你更快找到答案。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>企鹅直播观看需要付费吗？</summary>
+          <p>企鹅直播的大部分赛事可免费观看，部分重点场次提供更高码率与专属解说频道。所有可观看内容都会在直播间明确标注，不会在观看过程中临时变更。</p>
+        </details>
+        <details>
+          <summary>观看企鹅直播卡顿怎么办？</summary>
+          <p>建议先检查本地网络，随后在播放器中手动切换画质档位。企鹅直播支持自适应码率，若仍持续卡顿，可尝试刷新页面或更换浏览器，多数情况可以恢复正常播放。</p>
+        </details>
+        <details>
+          <summary>如何预约一场还没开始的比赛？</summary>
+          <p>在今日赛程或赛事详情页点击「预约提醒」，登录后即可保存预约。比赛开始前，企鹅直播会通过站内提示与推送通知提醒你，也可以在个人中心查看全部预约记录。</p>
+        </details>
+        <details>
+          <summary>企鹅直播支持在手机上看吗？</summary>
+          <p>支持。企鹅直播页面适配手机、平板与桌面浏览器，画面会随屏幕尺寸自动调整。登录同一账号后，收藏的赛事与观看记录可跨设备同步。</p>
+        </details>
+        <details>
+          <summary>直播间评论被误判怎么办？</summary>
+          <p>可在对应评论旁点击举报或反馈入口，说明具体情况。企鹅直播会对反馈内容进行人工复核，若确认误判，会恢复内容并优化后续识别策略。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="community-title">
+    <div class="container comment-box">
+      <div class="section-head">
+        <span class="eyebrow">观众互动</span>
+        <h2 id="community-title">说说你在企鹅直播的观赛体验</h2>
+        <p>每一条留言都会被企鹅直播运营团队看到。欢迎分享你喜欢的解说风格、希望增加的赛事类型，或提出使用中的建议。</p>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="commentName" placeholder="你的昵称" maxlength="16" aria-label="昵称" required>
+        <input type="text" id="commentText" placeholder="写下你的观赛感受…" maxlength="120" aria-label="评论内容" required>
+        <button class="btn btn-primary" type="submit">发布评论</button>
+      </form>
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <div class="comment-item"><strong>看球的老周</strong><time>2026-12-02</time><p style="margin:.3rem 0 0">企鹅直播的篮球解说频道切换很方便，通勤路上也能看完半场。</p></div>
+        <div class="comment-item"><strong>星火应援团</strong><time>2026-12-01</time><p style="margin:.3rem 0 0">希望电竞板块多做一些赛后数据复盘，企鹅直播的画质一直很稳。</p></div>
+        <div class="comment-item"><strong>绿色草坪</strong><time>2026-11-30</time><p style="margin:.3rem 0 0">预约提醒功能很实用，重要比赛再也不用自己记时间了。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section id="subscribe" aria-labelledby="subscribe-title">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="subscribe-title">订阅企鹅直播开播提醒</h2>
+          <p>留下邮箱，企鹅直播会在你关注的赛事开播前发送提醒，并同步最新赛程与直播资讯。我们只发送与赛事相关的内容。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm">
+            <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅提醒</button>
+          </form>
+          <p class="form-note">订阅后可随时在邮件底部一键退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">企</span>企鹅直播</a>
+        <p>企鹅直播，专注体育与电竞赛事的高清在线直播平台。多路解说、实时数据、赛程提醒，让每一场精彩比赛都不缺席。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#live">正在直播</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>赛事分类</h3>
+        <ul>
+          <li><a href="#live">足球直播</a></li>
+          <li><a href="#live">篮球直播</a></li>
+          <li><a href="#live">电竞直播</a></li>
+          <li><a href="#live">综合赛事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#community">观众留言</a></li>
+          <li><a href="#subscribe">开播提醒订阅</a></li>
+          <li><a href="#faq">观看问题排查</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 企鹅直播 · 保留所有权利</span>
+      <span>本站内容为企鹅直播品牌展示页面，赛事信息以直播间为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer=null;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Match filter */
+  var chips=document.querySelectorAll('.chip');
+  var matches=document.querySelectorAll('#matchList .match');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter;
+      var visible=0;
+      matches.forEach(function(m){
+        var show=(f==='all'||m.dataset.cat===f);
+        m.classList.toggle('hide',!show);
+        if(show) visible++;
+      });
+      emptyTip.classList.toggle('hide',visible>0);
+    });
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      var n=liked?base:base+1;
+      btn.setAttribute('aria-pressed',liked?'false':'true');
+      btn.classList.toggle('liked',!liked);
+      span.textContent=n;
+      showToast(liked?'已取消点赞':'感谢点赞，企鹅直播会继续加油');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',saved?'false':'true');
+      btn.classList.toggle('saved',!saved);
+      btn.textContent=saved?'☆ 收藏':'★ 已收藏';
+      showToast(saved?'已取消收藏':'已收藏，可在个人中心查看');
+    });
+  });
+
+  /* Comment form */
+  var commentForm=document.getElementById('commentForm');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim();
+    var text=document.getElementById('commentText').value.trim();
+    if(!name||!text){showToast('请填写昵称和评论内容');return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    var strong=document.createElement('strong');
+    strong.textContent=name;
+    var time=document.createElement('time');
+    var d=new Date();
+    time.textContent=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    var p=document.createElement('p');
+    p.style.margin='.3rem 0 0';
+    p.textContent=text;
+    item.appendChild(strong);
+    item.appendChild(time);
+    item.appendChild(p);
+    var list=document.getElementById('commentList');
+    list.insertBefore(item,list.firstChild);
+    commentForm.reset();
+    showToast('评论已发布，感谢分享');
+  });
+
+  /* Subscribe form */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!email){return;}
+    this.reset();
+    showToast('订阅成功，企鹅直播开播前会提醒你');
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
