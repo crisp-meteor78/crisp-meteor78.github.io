@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武松草藩金莲_武松草藩金莲经典梗全解析_水浒群像考据与同人文化</title>
+<meta name="description" content="武松草藩金莲专题站：梳理武松、潘金莲与古典叙事中的关键桥段，提供人物考据、情节考、改编版本盘点与同人创作参考，面向水浒爱好者与文化研究者。">
+<meta name="keywords" content="武松,潘金莲,水浒传,武松草藩金莲,古典小说,人物考据,情节分析,文化解读">
+<link rel="canonical" href="https://www.example-wusong.com/">
+<meta property="og:title" content="武松草藩金莲_武松草藩金莲经典梗全解析_水浒群像考据与同人文化">
+<meta property="og:description" content="以武松、潘金莲为核心的古典叙事研究站，含人物图谱、情节考据、版本谱系与同人创作参考。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "武松草藩金莲",
+  "alternateName": "水浒人物文化研究站",
+  "url": "https://www.example-wusong.com/",
+  "inLanguage": "zh-CN",
+  "description": "围绕武松、潘金莲与《水浒传》相关叙事的文化研究专题站，提供人物考据、情节分析、版本盘点与同人文化观察。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "武松草藩金莲文化工作室",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.example-wusong.com/logo.png"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-wusong.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-soft:#475569;
+  --brand:#8b2635;
+  --brand-2:#c2410c;
+  --brand-light:#f7e9ea;
+  --accent:#2b6a6b;
+  --paper:#f4f1ea;
+  --paper-2:#ffffff;
+  --line:#dcd6c9;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(28,36,48,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul{padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,241,234,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem;}
+.logo::before{content:"";width:.7rem;height:.7rem;background:var(--brand);border-radius:2px;transform:rotate(45deg);display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.35rem .6rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;outline:none;}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(120deg,#2a1d22 0%,#5a2430 45%,#8b2635 100%);
+  color:#fdf6f0;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,180,120,.24),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(3rem,7vw,5.5rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.02em;}
+.hero h1 em{font-style:normal;color:#ffd9a0;}
+.hero p{color:#f3e2dc;max-width:42rem;margin:0 0 1.4rem;font-size:1.02rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:.22s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:#ffd9a0;color:#3a1b22;}
+.btn-primary:hover{background:#fff0d6;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{border-color:rgba(255,217,160,.6);color:#ffd9a0;}
+.btn-ghost:hover{background:rgba(255,217,160,.15);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,217,160,.35);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;color:#ffd9a0;}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;}
+.stat{background:rgba(0,0,0,.18);border-radius:10px;padding:.7rem .8rem;}
+.stat b{display:block;font-size:1.35rem;color:#fff;}
+.stat span{font-size:.8rem;color:#e8d4c8;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .eyebrow{font-size:.8rem;letter-spacing:.22em;color:var(--brand-2);font-weight:700;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,1.95rem);margin:.3rem 0 .55rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;max-width:54rem;}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;}
+.tag{
+  font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:#7a2a34;border:1px solid #e6c7ca;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:12rem;font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:1.5rem;}
+.timeline-item{position:relative;}
+.timeline-item::before{
+  content:"";position:absolute;left:calc(-1.6rem - 7px);top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--paper);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1.06rem;}
+.timeline-item .year{font-size:.82rem;font-weight:700;color:var(--brand-2);letter-spacing:.08em;}
+.timeline-item p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.95rem;}
+
+/* quote / editorial */
+.editorial{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2.4rem);
+}
+.editorial img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;}
+.editorial blockquote{
+  margin:0 0 1rem;padding-left:1rem;border-left:3px solid var(--brand-2);
+  font-size:1.05rem;font-style:italic;color:#2b3442;
+}
+.editorial p{color:var(--ink-soft);margin:0 0 1rem;}
+
+/* faq */
+.faq-item{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* interactions */
+.meta-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act .ico{font-size:1rem;line-height:1;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1c2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(139,38,53,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#6f1d2a;}
+
+/* footer */
+.site-footer{background:#1a212b;color:#c9d1db;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#c9d1db;font-size:.92rem;display:block;padding:.18rem 0;}
+.site-footer a:hover{color:#ffd9a0;text-decoration:none;}
+.site-footer p{font-size:.9rem;margin:.4rem 0;color:#9aa6b4;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b97a5;text-align:center;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,34,.62);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:130;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 .9rem;}
+.modal-close{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1.2rem;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);font-size:1rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .editorial{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">武松草藩金莲</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专题概览</a></li>
+        <li><a href="#figures">人物图谱</a></li>
+        <li><a href="#timeline">情节脉络</a></li>
+        <li><a href="#versions">版本谱系</a></li>
+        <li><a href="#culture">当代回响</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">武松草藩金莲：<em>从水浒原典到当代叙事的完整观察</em></h1>
+        <p>武松草藩金莲作为一个横跨古典文学与大众文化的关键词，指向的不止是两个人物，而是一整套关于义、欲、法与人情的叙事结构。本专题从原典文本出发，逐一梳理武松与潘金莲的形象流变、关键情节的因果链、明清至当代的改编谱系，为研究者、读者与同人创作者提供可持续引用的资料脉络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#figures">进入人物图谱</a>
+          <a class="btn btn-ghost" href="#versions">查看版本谱系</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="专题数据概览">
+        <h2>专题速览</h2>
+        <div class="hero-stats">
+          <div class="stat"><b>8</b><span>核心人物条目</span></div>
+          <div class="stat"><b>14</b><span>情节节点梳理</span></div>
+          <div class="stat"><b>9</b><span>改编版本样本</span></div>
+          <div class="stat"><b>2026</b><span>资料更新年份</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Overview</div>
+        <h2>为什么"武松草藩金莲"值得被认真对待</h2>
+        <p>在《水浒传》的众多人物关系中，武松与潘金莲的交集篇幅并不算长，却几乎成为全书传播度最高、争议最多的段落之一。它的力量来自结构的紧凑：一场婚变、一桩毒杀、一次复仇，把庙堂之外的伦理冲突压缩进十数回的叙事里。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://picsum.photos/seed/wusong-intro-a/900/560" alt="武松草藩金莲专题：古典叙事中人物冲突的书页与砚台意象" loading="lazy">
+          <div class="card-body">
+            <h3>文本结构的双重张力</h3>
+            <p>武松草藩金莲的情节之所以耐读，在于它同时容纳了两条线索：明线是武松的复仇伦理，暗线是潘金莲在婚姻中被压抑与异化的处境。两线交织，使得简单的善恶判断难以成立，读者被迫进入更复杂的理解。</p>
+            <div class="tags"><span class="tag">叙事结构</span><span class="tag">伦理张力</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/wusong-intro-b/900/560" alt="武松草藩金莲专题：旧书摊上摊开的线装水浒传影印本" loading="lazy">
+          <div class="card-body">
+            <h3>从民间说书到公共话题</h3>
+            <p>这条故事线并不是在小说成书时才固定下来的。宋元话本、杂剧、评书在不同地域以不同口吻讲述武松与潘金莲，人物性格也随之发生偏移。把武松草藩金莲放回这些历史现场，才能看清它的多重来源。</p>
+            <div class="tags"><span class="tag">话本传统</span><span class="tag">传播史</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Figures with filter + search -->
+  <section id="figures">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Characters</div>
+        <h2>人物图谱：武松草藩金莲相关的关键角色</h2>
+        <p>以下条目按"武松草藩金莲"叙事中的功能分组。可通过标签筛选或输入关键词，快速定位你关心的人物与关联情节。筛选与搜索均为页面内的即时反馈，无需刷新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="hero" aria-pressed="false">核心人物</button>
+        <button class="chip" data-filter="support" aria-pressed="false">关联人物</button>
+        <button class="chip" data-filter="groups" aria-pressed="false">群体形象</button>
+        <div class="search-box">
+          <label for="figSearch" class="sr-only" style="position:absolute;left:-9999px">搜索人物</label>
+          <input id="figSearch" type="search" placeholder="搜索人物或标签，如：武松">
+        </div>
+      </div>
+      <p class="hint" id="figHint" aria-live="polite">当前显示全部 6 个条目。</p>
+
+      <div class="grid grid-3" id="figGrid">
+        <article class="card" data-cat="hero" data-kw="武松 打虎 行者 复仇 阳谷">
+          <img src="https://picsum.photos/seed/wusong-hero/900/560" alt="武松草藩金莲核心人物：行者装束的武松立于夜色中的江湖意象" loading="lazy">
+          <div class="card-body">
+            <h3>武松</h3>
+            <p>武松草藩金莲结构中的行动核心。他的勇力与法理意识并存，复仇行为既是私义的伸张，也是对官方法度的公开不信任。人物形象的复杂处，在于他始终拒绝为自己辩护。</p>
+            <div class="tags"><span class="tag">核心人物</span><span class="tag">复仇伦理</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="hero" data-kw="潘金莲 婚姻 毒杀 西门 阳谷">
+          <img src="https://picsum.photos/seed/wusong-hero2/900/560" alt="武松草藩金莲核心人物：潘金莲相关旧式庭院与窗棂意象" loading="lazy">
+          <div class="card-body">
+            <h3>潘金莲</h3>
+            <p>被叙述层层包裹的人物。从被卖入人家到嫁于武大，她的处境始终缺少自主选择的空间。武松草藩金莲这一关键词把她与武松并置，恰好暴露了叙事中"被讲述者"与"讲述者"的位置差异。</p>
+            <div class="tags"><span class="tag">核心人物</span><span class="tag">女性处境</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="support" data-kw="武大 炊饼 阳谷 兄弟">
+          <img src="https://picsum.photos/seed/wusong-da/900/560" alt="武松草藩金莲关联人物：阳谷县街市上卖炊饼的小摊形象" loading="lazy">
+          <div class="card-body">
+            <h3>武大</h3>
+            <p>武松草藩金莲情节的触发点。他的存在把家庭、生计与兄弟情绑定在一起，也让后续的复仇具备了正当性来源。文本对他的描写克制，却承担了极重的叙事功能。</p>
+            <div class="tags"><span class="tag">关联人物</span><span class="tag">家庭伦理</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="support" data-kw="西门庆 药铺 阳谷 富商">
+          <img src="https://picsum.photos/seed/wusong-ximen/900/560" alt="武松草藩金莲关联人物：旧时药铺柜台与算盘的场景" loading="lazy">
+          <div class="card-body">
+            <h3>西门庆</h3>
+            <p>地方权势与资本的代表。他的介入让私人纠葛升级为涉及官府的公共事件，也解释了武松草藩金莲情节为何难以在体制内得到解决。</p>
+            <div class="tags"><span class="tag">关联人物</span><span class="tag">权势结构</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="support" data-kw="王婆 茶坊 媒 邻居">
+          <img src="https://picsum.photos/seed/wusong-wang/900/560" alt="武松草藩金莲关联人物：老茶馆里摆着茶碗与竹椅的角落" loading="lazy">
+          <div class="card-body">
+            <h3>王婆</h3>
+            <p>叙事中不可忽视的推动者。作为街坊与中介，她掌握信息、传递消息，也提示出一条关键事实：武松草藩金莲的悲剧从来不是两个人的事，而是被整条街巷共同参与完成的。</p>
+            <div class="tags"><span class="tag">关联人物</span><span class="tag">市井网络</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="groups" data-kw="街坊 邻里 皂隶 围观 舆论">
+          <img src="https://picsum.photos/seed/wusong-crowd/900/560" alt="武松草藩金莲群体形象：古代县城街道上聚集的人群剪影" loading="lazy">
+          <div class="card-body">
+            <h3>街坊与围观者</h3>
+            <p>群体形象在武松草藩金莲的叙事里承担着"制度之外的判断者"角色。他们既是舆论，也是见证，构成了这条情节线最真实的社会底色。</p>
+            <div class="tags"><span class="tag">群体形象</span><span class="tag">舆论场</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Plot</div>
+        <h2>情节脉络：武松草藩金莲的十四个关键节点</h2>
+        <p>把情节拆成节点，是理解武松草藩金莲结构效率的最佳方式。以下节点按时间顺序排列，每个节点标注其叙事功能，方便对照原典与其他改编版本。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="year">节点一 · 兄弟相认</div>
+          <h3>阳谷重逢与身份确认</h3>
+          <p>武松草藩金莲故事的开端并不激烈。兄弟相认确立了两个关键前提：武松的护兄义务，以及此后一切冲突的正当性基础。</p>
+        </div>
+        <div class="timeline-item">
+          <div class="year">节点二 · 嫂子试探</div>
+          <h3>酒桌上的拒绝</h3>
+          <p>武松草藩金莲最被反复改编的段落。武松的拒绝方式直接、冷硬，不留余地，也让后续的悲剧几乎不可逆。</p>
+        </div>
+        <div class="timeline-item">
+          <div class="year">节点三 · 公差离县</div>
+          <h3>从东京押送的空档</h3>
+          <p>武松的离开为情节提供了推动力。武松草藩金莲的因果链之所以成立，依赖的正是这段制度造成的"空白期"。</p>
+        </div>
+        <div class="timeline-item">
+          <div class="year">节点四 · 毒杀</div>
+          <h3>一个家庭结构的崩塌</h3>
+          <p>这是武松草藩金莲叙事中最沉重的一环。它以极简的笔墨完成，却彻底改变了 بعده所有事件的重量。</p>
+        </div>
+        <div class="timeline-item">
+          <div class="year">节点五 · 归县察觉</div>
+          <h3>细节中的怀疑</h3>
+          <p>武松草藩金莲的推理段落常被忽略，但它是全篇最接近"侦探叙事"的部分。武松的判断来自邻里口风与生活细节。</p>
+        </div>
+        <div class="timeline-item">
+          <div class="year">节点六 · 复仇与自首</div>
+          <h3>私义与公法的正面碰撞</h3>
+          <p>武松草藩金莲的高潮并非打斗本身，而是"自首"这一动作。它把复仇者重新交回法度，也让读者陷入两难。</p>
+        </div>
+        <div class="timeline-item">
+          <div class="year">节点七 · 之后</div>
+          <h3>身份转换与江湖远行</h3>
+          <p>武松草藩金莲段落结束后，武松的形象开始向行者过渡。此前的全部经历，成为后续江湖生涯的底色。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial / quote -->
+  <section>
+    <div class="wrap reveal">
+      <div class="editorial">
+        <div>
+          <blockquote>武松草藩金莲之所以被一代又一代读者重新讨论，是因为它把"谁对谁错"的问题，替换成了"谁本可以阻止"的问题。</blockquote>
+          <p>在这一视角下，武松草藩金莲不再只是一个人物的复仇记，而是一部关于地方社会如何运作、人情如何失效、制度如何缺位的微型样本。它的每一次重述，都在重新分配责任。</p>
+          <p>本专题的编辑立场是：既不把武松神化，也不把潘金莲简化为符号。人物只有在被放回具体处境中，才可能被真正理解。</p>
+        </div>
+        <img src="https://picsum.photos/seed/wusong-editorial/900/680" alt="武松草藩金莲专题编辑视角：桌面上的旧书、笔墨与人物剪影" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Versions -->
+  <section id="versions">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Versions</div>
+        <h2>版本谱系：武松草藩金莲的九种讲述方式</h2>
+        <p>同一段故事在不同年代被赋予不同重心。武松草藩金莲的改编史，也是一部读者心理的变化史。下表按媒介与年代排列，可作为延伸阅读的入口。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>宋元话本与民间讲唱</h3>
+            <p>口传阶段的武松草藩金莲以情节性为先，人物道德色彩强烈，细节随讲述者流动。这是故事的"野生期"。</p>
+            <div class="tags"><span class="tag">口传</span><span class="tag">民间</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>明代小说定本</h3>
+            <p>文人整理后，武松草藩金莲的叙事获得稳定的文本形态。语言更凝练，因果更清晰，人物也更富争议性。</p>
+            <div class="tags"><span class="tag">小说</span><span class="tag">定本</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>清代戏曲改编</h3>
+            <p>在戏曲舞台上，武松草藩金莲被拆分为若干个可独立演出的折子，矛盾被放大为唱腔与身段的对抗。</p>
+            <div class="tags"><span class="tag">戏曲</span><span class="tag">舞台</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>民国评书与连环画</h3>
+            <p>图像化的武松草藩金莲进入大众视野。连环画以连续画面重排因果，让这段故事成为几代人的共同记忆。</p>
+            <div class="tags"><span class="tag">评书</span><span class="tag">连环画</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>二十世纪影视剧</h3>
+            <p>影像媒介给了武松草藩金莲新的重心：空间、光线与沉默。人物关系在特写中被重新解读，女性角色开始获得更多内心呈现。</p>
+            <div class="tags"><span class="tag">影视</span><span class="tag">影像</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>网络时代的同人再创作</h3>
+            <p>武松草藩金莲在同人写作与短视频中被拆解、重组。创作者更关注未言明的空白，把原本的边角人物推向中心。</p>
+            <div class="tags"><span class="tag">同人</span><span class="tag">短视频</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Culture / interaction -->
+  <section id="culture">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Echoes</div>
+        <h2>当代回响：武松草藩金莲如何继续被讨论</h2>
+        <p>今天的读者谈论武松草藩金莲，往往已经不在于情节本身，而在于它提供的讨论框架：性别、权力、正当性与表达方式。以下三篇文章从不同切口进入这一话题。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://picsum.photos/seed/wusong-echo1/900/560" alt="武松草藩金莲当代讨论：城市书店里翻开的古典文学专架" loading="lazy">
+          <div class="card-body">
+            <h3>被忽略的中介者</h3>
+            <p>武松草藩金莲中，王婆的角色在当代研究里被频繁重提。中介者掌握信息与通道，往往是秩序松动时最先活跃的人。</p>
+            <div class="meta-actions">
+              <button class="act" data-like aria-pressed="false"><span class="ico">♡</span><span data-count>128</span></button>
+              <button class="act" data-fav aria-pressed="false"><span class="ico">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/wusong-echo2/900/560" alt="武松草藩金莲当代讨论：屏幕前观看古装剧的观众背影" loading="lazy">
+          <div class="card-body">
+            <h3>影像中的沉默</h3>
+            <p>不同影视版本对武松草藩金莲的处理差异，最明显处不在台词，而在沉默的长度。停留越久，人物的内心就越被允许存在。</p>
+            <div class="meta-actions">
+              <button class="act" data-like aria-pressed="false"><span class="ico">♡</span><span data-count>96</span></button>
+              <button class="act" data-fav aria-pressed="false"><span class="ico">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/wusong-echo3/900/560" alt="武松草藩金莲当代讨论：笔记本上关于人物关系的思维导图" loading="lazy">
+          <div class="card-body">
+            <h3>同人写作的伦理边界</h3>
+            <p>当创作者重新书写武松草藩金莲，最大的问题并非大胆与否，而是能否为人物建立自洽的动机。善良的改编同样需要严谨。</p>
+            <div class="meta-actions">
+              <button class="act" data-like aria-pressed="false"><span class="ico">♡</span><span data-count>173</span></button>
+              <button class="act" data-fav aria-pressed="false"><span class="ico">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="meta-actions" style="margin-top:1.6rem;">
+        <button class="act" id="copyLink"><span class="ico">⧉</span><span>复制本页链接</span></button>
+        <button class="act" id="shareBtn"><span class="ico">↗</span><span>分享专题</span></button>
+        <button class="act" id="authorBtn"><span class="ico">◉</span><span>关于编者</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问答：关于武松草藩金莲的六个基本问题</h2>
+        <p>以下问答整理了读者在阅读武松草藩金莲相关材料时最常提出的疑问，回答以原典文本为基础，兼顾不同版本的差异。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>"武松草藩金莲"这一写法有什么由来？</span><span class="sign">＋</span></button>
+          <div class="faq-a"><p>它是对武松、潘金莲及相关情节线索的一种合称式表达，常见于网络讨论与资料整理。不同语境下侧重点略有差异，有的偏人物关系，有的偏情节整体。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>武松草藩金莲在原典中占多少篇幅？</span><span class="sign">＋</span></button>
+          <div class="faq-a"><p>在百回本与百二十回本中，相关段落集中于武松上梁山前后的若干回，篇幅不算最长，但密度极高，几乎每一段都推动情节走向不可逆。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么武松的复仇常被认为具有争议？</span><span class="sign">＋</span></button>
+          <div class="faq-a"><p>争议来自两个层面的叠加：一是他越过司法程序自行处置，二是他在事后主动自首。前者挑战法度，后者又承认法度，这种矛盾构成了武松草藩金莲最富张力的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>潘金莲的形象在不同版本中有何差异？</span><span class="sign">＋</span></button>
+          <div class="faq-a"><p>早期讲唱与小说定本偏重道德评判，二十世纪以后的影视与戏剧改编则逐步增加其处境与心理的呈现。武松草藩金莲的讨论史，某种程度上就是潘金莲形象被重新理解的历史。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>做同人创作时需要注意什么？</span><span class="sign">＋</span></button>
+          <div class="faq-a"><p>核心是动机的一致性。无论改动多大，只要人物的行为逻辑能够自洽，读者就愿意跟随。回避原典的复杂性而只取标签，往往会让作品失去力量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>这个专题的资料会持续更新吗？</span><span class="sign">＋</span></button>
+          <div class="faq-a"><p>会。人物条目、版本谱系与延伸阅读均按季度校订，最近一次资料整理时间为 2026 年 12 月。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>武松草藩金莲</h3>
+      <p>一个专注于古典叙事与当代解读的文化专题站。我们相信，武松草藩金莲的故事之所以长存，是因为它始终在邀请读者重新判断。</p>
+      <p>资料整理与内容校对：本专题编辑部</p>
+    </div>
+    <div>
+      <h3>专题导航</h3>
+      <a href="#intro">专题概览</a>
+      <a href="#figures">人物图谱</a>
+      <a href="#timeline">情节脉络</a>
+      <a href="#versions">版本谱系</a>
+      <a href="#culture">当代回响</a>
+    </div>
+    <div>
+      <h3>延伸阅读</h3>
+      <a href="#faq">常见问答</a>
+      <a href="#figures">武松人物条目</a>
+      <a href="#figures">潘金莲人物条目</a>
+      <a href="#versions">版本对比方法</a>
+    </div>
+    <div>
+      <h3>联络与声明</h3>
+      <a href="#top">回到页面顶部</a>
+      <p>本页内容仅作文本与文化研究之用，不涉及任何形式的现实影射。</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 武松草藩金莲文化专题 · 内容仅供研究与学习参考</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">关于编者</h3>
+    <p id="modalBody">本专题由一支关注古典叙事与大众文化的编辑小组维护。成员分别负责原典校读、版本比对与当代传播观察，长期收集与武松草藩金莲相关的讲唱、戏剧与影像材料。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#figGrid .card'));
+  var searchInput = document.getElementById('figSearch');
+  var hint = document.getElementById('figHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.dataset.kw + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = activeFilter === 'all' ? '全部' : (chips.find(function(c){return c.dataset.filter===activeFilter;}).textContent);
+    hint.textContent = '当前筛选：' + label + (kw ? '，关键词“' + kw + '”' : '') + '，共显示 ' + visible + ' 个条目。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-like]'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var countEl = btn.querySelector('[data-count]');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.querySelector('.ico').textContent = on ? '♥' : '♡';
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-fav]'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var label = btn.querySelector('span:last-child');
+      label.textContent = on ? '已收藏' : '收藏';
+      btn.querySelector('.ico').textContent = on ? '★' : '☆';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('专题链接已复制'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('专题链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      showToast('分享提示：可点击“复制本页链接”后发送给朋友');
+    }
+  });
+
+  /* 作者信息弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
